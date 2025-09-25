@@ -1,0 +1,37 @@
+{
+  "name": "rethinc-puppet_profiles",
+  "version": "0.1.0",
+  "author": "Rethinc - Software Engineering Services",
+  "summary": "Corporate Puppet Profiles Module",
+  "license": "proprietary",
+  "source": "https://github.com/rethinc-oss/puppet-profiles",
+  "dependencies": [
+    { "name":"puppetlabs/stdlib", "version_requirement":"9.7.0" },
+    { "name":"puppetlabs/apt", "version_requirement":"9.4.0" },
+    { "name":"puppet/unattended_upgrades", "version_requirement":"9.0.0" },
+    { "name":"puppet/systemd", "version_requirement":"8.3.1" },
+    { "name":"puppet/chrony", "version_requirement":"4.0.0" },
+    { "name":"puppetlabs/sshkeys_core", "version_requirement":"2.5.1" },
+    { "name":"puppet/nginx", "version_requirement":"7.0.1" },
+    { "name":"puppetlabs-mysql", "version_requirement": "16.3.0" },
+    { "name":"saz/ssh", "version_requirement":"13.1.0" },
+    { "name":"puppet/letsencrypt", "version_requirement":"12.0.0" },
+    { "name":"puppetlabs/inifile", "version_requirement":"6.2.0" },
+    { "name":"puppetlabs/concat", "version_requirement":"9.1.0" }    
+  ],
+  "requirements": [
+    {
+      "name": "puppet",
+      "version_requirement": ">= 7.16.0 < 8.0.0"
+    }
+  ],
+  "operatingsystem_support": [
+    {
+      "operatingsystem": "Ubuntu",
+      "operatingsystemrelease": ["22.04"]
+    }
+  ],
+  "pdk-version": "0.5.0-d365a90",
+  "template-url": "https://github.com/puppetlabs/baker-round",
+  "template-ref": "0.1.0"
+}
