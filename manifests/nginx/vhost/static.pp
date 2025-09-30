@@ -258,6 +258,7 @@ define puppet_profiles::nginx::vhost::static (
   ### Declare vhost specific cronjobs
   #############################################################################
 
+  stdlib::ensure_packages('cron')
   $cronjobs.each |$cronjob| {
     $_command = "${user_dir}/cronjobs/${cronjob['name']}"
 
